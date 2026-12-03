@@ -1,0 +1,120 @@
+/* GLOBAL STYLES */
+
+html { box-sizing:border-box; }
+*,*:before, *:after { box-sizing: inherit; }
+
+header .top-bar {
+	color: white;
+	background-color: #000000;
+	padding: 0px 3%;
+ 	display: flex;
+ 	align-items: center;
+ 	justify-content: space-between;
+ 	font-weight: bold;
+  }
+header .main-header {
+	color: black;
+	background-color: #87B14B;
+	padding: 24px 3%;
+ 	display: flex;
+ 	align-items: center;
+ 	justify-content: space-between;
+  }
+body { font-family:"Mulish",sans-serif;}
+
+
+
+/* NAVIGATION */
+nav li { list-style:none; padding-left:0; } /* targetting the list items in the nav */
+nav ul { display: flex;
+  justify-content: center;
+  /*gap: 50px;*/
+}
+
+
+/*BUTTONS*/
+.topbar-link { /*top bar links*/
+  	display: inline-block;
+  	padding: 10px 18px;
+  	text-decoration: none;
+}
+.topbar-link:hover { text-decoration: underline; }
+
+
+.nav-link { /*nav bar links*/
+	color: black;
+  	display: inline-block;
+  	padding: 10px 18px;
+  	background-color: #87B14B;
+  	text-decoration: none;
+  	font-weight: bold;
+
+}
+.nav-link:hover { background-color: #8DEF00; }
+
+
+.button { /*green button*/
+	color: black;
+  	display: inline-block;
+  	padding: 20px 26px;
+  	background-color: #87B14B;
+  	text-decoration: none;
+  	border: 2px solid #000000;
+  	font-weight: bold;
+  	text-align: center;
+}
+.button:hover { background-color: #8DEF00; }
+
+.button-secondary { /*orange button*/
+	color: black;
+  	display: inline-block;
+  	padding: 20px 26px;
+  	background-color: #D49229;
+  	text-decoration: none;
+  	border: 2px solid #000000;
+  	font-weight: bold;
+  	text-align: center;
+}
+.button-secondary:hover { background-color: #FF9D00; }
+
+
+/* IMAGES */
+.card-img-wrap { 
+	width: 287px;
+	height: 279px;
+}
+
+.card-img-wrap-lg { 
+	width: 500px;
+	height: 500px;
+}
+
+.card-img { /*shows middle of image*/
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* INDEX HERO */
+.hero-img { /*index.html*/
+  position: relative;
+  background-image: url(images/hero4.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: 100% 50%;
+  height: 600px;
+
+  display: grid;
+  grid-template: repeat(12, 1fr) / repeat(12, 1fr);
+}
+
+.index-hero-text {
+	grid-area: 3 / 3 / 4 / 5;
+	font-family:"Anton",sans-serif;
+	font-size: 64px;
+	color: white;
+}
+
+.index-hero-button { 
+	grid-area: 4 / 3 / 5 / 4;
+ }
